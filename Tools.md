@@ -15,3 +15,7 @@ Link: https://github.com/arcusmaximus/VNTranslationTools/releases/tag/v0.0.41
 Usage:
 - Download and extract the files
 - `VNTextPatch extractlocal <folder containing original game files> <folder to receive .json files>`
+
+# GARbro
+Link: https://github.com/morkt/GARbro  
+Note: Use the installer to avoid missing dependencies
