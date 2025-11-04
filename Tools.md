@@ -7,6 +7,8 @@ Usage:
 - In addition to the game window, another window will open
 - Drag and drop game resource files onto this new window to extract them
 
+Note: Longer directory paths may cause issues
+
 # VNTranslationTools
 A tool for converting game script files into a more readable format.  
 Link: https://github.com/arcusmaximus/VNTranslationTools/releases/tag/v0.0.41  
