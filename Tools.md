@@ -9,6 +9,9 @@ Usage:
 
 Note: Longer directory paths may cause issues
 
+# KrkrExtract Old Version
+Link: https://github.com/xmoezzz/KrkrExtract/releases/tag/1.0.3.1
+
 # VNTranslationTools
 A tool for converting game script files into a more readable format.  
 Link: https://github.com/arcusmaximus/VNTranslationTools/releases/tag/v0.0.41  
