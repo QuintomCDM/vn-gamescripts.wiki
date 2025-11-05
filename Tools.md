@@ -19,3 +19,11 @@ Usage:
 # GARbro
 Link: https://github.com/morkt/GARbro  
 Note: Use the installer to avoid missing dependencies
+
+# RLDManager
+A tool for viewing and editing RLD files.  
+Link: https://github.com/marcussacana/RLDManager
+
+# RLD Text Extractor
+A port of RLDManager's text extraction feature.  
+Link: https://github.com/QuintomCDM/rldtextextractor
