@@ -10,6 +10,10 @@ Extracted game resources using [KrkrExtract](tools#krkrextract-5.0.0.2) and conv
 [Click here](https://github.com/QuintomCDM/vn-gamescripts/blob/main/gamescripts/v22503/v22503_%E3%83%A4%E3%83%B3%E3%83%87%E3%83%AC%E3%81%AA%E3%81%8A%E5%A7%89%E3%81%A1%E3%82%83%E3%82%93%E3%81%AB%E6%84%9B%E3%81%97%E5%B0%BD%E3%81%95%E3%82%8C%E3%82%8B%E7%9B%A3%E7%A6%81%E6%80%A7%E6%B4%BB.txt)  
 Extracted game resources using [GARbro](tools#garbro) and converted to readable format with [VNTranslationTools](tools#vntranslationtools)
 
+# やめて！ お姉ちゃん！！ 白いオシッコがでちゃう！！ (v26757)
+[Click here](https://github.com/QuintomCDM/vn-gamescripts/blob/main/gamescripts/v26757/v26757_%E3%82%84%E3%82%81%E3%81%A6%EF%BC%81%20%E3%81%8A%E5%A7%89%E3%81%A1%E3%82%83%E3%82%93%EF%BC%81%EF%BC%81%20%E7%99%BD%E3%81%84%E3%82%AA%E3%82%B7%E3%83%83%E3%82%B3%E3%81%8C%E3%81%A7%E3%81%A1%E3%82%83%E3%81%86%EF%BC%81%EF%BC%81.txt)  
+Extracted game resources using [KrkrExtract Old Version](tools#krkrextract-old-version) and converted to readable format with [VNTranslationTools](tools#vntranslationtools)
+
 # 巨乳でエッチなお姉ちゃん達が僕のチ○ポを２４時間離してくれない！ (v27074)
 [Click here](https://github.com/QuintomCDM/vn-gamescripts/blob/main/gamescripts/v27074/v27074_%E5%B7%A8%E4%B9%B3%E3%81%A7%E3%82%A8%E3%83%83%E3%83%81%E3%81%AA%E3%81%8A%E5%A7%89%E3%81%A1%E3%82%83%E3%82%93%E9%81%94%E3%81%8C%E5%83%95%E3%81%AE%E3%83%81%E2%97%8B%E3%83%9D%E3%82%92%EF%BC%92%EF%BC%94%E6%99%82%E9%96%93%E9%9B%A2%E3%81%97%E3%81%A6%E3%81%8F%E3%82%8C%E3%81%AA%E3%81%84%EF%BC%81.txt)  
 Extracted game resources using [GARbro](tools#garbro) and converted to readable format with [VNTranslationTools](tools#vntranslationtools)
