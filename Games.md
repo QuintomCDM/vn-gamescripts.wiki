@@ -18,6 +18,12 @@ Extracted game resources using [KrkrExtract Old Version](tools#krkrextract-old-v
 [Click here](https://github.com/QuintomCDM/vn-gamescripts/blob/main/gamescripts/v27074/v27074_%E5%B7%A8%E4%B9%B3%E3%81%A7%E3%82%A8%E3%83%83%E3%83%81%E3%81%AA%E3%81%8A%E5%A7%89%E3%81%A1%E3%82%83%E3%82%93%E9%81%94%E3%81%8C%E5%83%95%E3%81%AE%E3%83%81%E2%97%8B%E3%83%9D%E3%82%92%EF%BC%92%EF%BC%94%E6%99%82%E9%96%93%E9%9B%A2%E3%81%97%E3%81%A6%E3%81%8F%E3%82%8C%E3%81%AA%E3%81%84%EF%BC%81.txt)  
 Extracted game resources using [GARbro](tools#garbro) and converted to readable format with [VNTranslationTools](tools#vntranslationtools)
 
+# 五等分の花嫁∬　～夏の思い出も五等分～ (v29889)
+[Click here](https://github.com/QuintomCDM/vn-gamescripts/blob/main/gamescripts/v29889/v29889_%E4%BA%94%E7%AD%89%E5%88%86%E3%81%AE%E8%8A%B1%E5%AB%81%E2%88%AC%E3%80%80%EF%BD%9E%E5%A4%8F%E3%81%AE%E6%80%9D%E3%81%84%E5%87%BA%E3%82%82%E4%BA%94%E7%AD%89%E5%88%86%EF%BD%9E.txt)  
+Extracted game script using [FreeMote](tools#freemote)  
+The key is "523aad2de7132". It can be found in the game's executable file by opening it with a hex editor and searching for "script/.script_info.psb.m". The key is the by 00 bytes surrounded string before it. https://zenhax.com/viewtopic.php@t=7898.html  
+It can then be extracted using FreeMote's command line: `PsbDecompile.exe info-psb -k 523aad2de7132 scenario_info.psb.m -a`
+
 # 夏への方舟Ⅰ (v49542)
 [Click here](https://github.com/QuintomCDM/vn-gamescripts/blob/main/gamescripts/v49542/v49542_%E5%A4%8F%E3%81%B8%E3%81%AE%E6%96%B9%E8%88%9F%E2%85%A0.txt)  
 Extracted game script using [RLD Text Extractor](tools#rld-text-extractor)  
