@@ -30,3 +30,6 @@ Link: https://github.com/marcussacana/RLDManager
 # RLD Text Extractor
 A port of RLDManager's text extraction feature.  
 Link: https://github.com/QuintomCDM/rldtextextractor
+
+# FreeMote
+Link: https://github.com/UlyssesWu/FreeMote
