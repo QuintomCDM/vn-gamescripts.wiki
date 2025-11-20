@@ -30,6 +30,12 @@ Extracted game script using [FreeMote](tools#freemote)
 The key is "523aad2de7132". It can be found in the game's executable file by opening it with a hex editor and searching for "script/.script_info.psb.m". The key is the by 00 bytes surrounded string before it. https://zenhax.com/viewtopic.php@t=7898.html  
 It can then be extracted using FreeMote's command line: `PsbDecompile.exe info-psb -k 523aad2de7132 scenario_info.psb.m -a`
 
+# 五等分の花嫁 ～彼女と交わす五つの約束～ (v43704)
+[Click here](https://github.com/QuintomCDM/vn-gamescripts/blob/main/gamescripts/v43704/v43704_%E4%BA%94%E7%AD%89%E5%88%86%E3%81%AE%E8%8A%B1%E5%AB%81%20%EF%BD%9E%E5%BD%BC%E5%A5%B3%E3%81%A8%E4%BA%A4%E3%82%8F%E3%81%99%E4%BA%94%E3%81%A4%E3%81%AE%E7%B4%84%E6%9D%9F%EF%BD%9E.txt)  
+Extracted game script using [NxFileViewer](tools#nxfileviewer) and [FreeMote](tools#freemote)  
+The key is "523aad2de7132". It can be found by extracting the "main" file from the Switch ROM and running `grep -a -o '[0-9a-f]\{13\}' main` on it.  
+It can then be extracted using FreeMote's command line: `PsbDecompile.exe info-psb -k 523aad2de7132 scenario_info.psb.m -a`
+
 # 夏への方舟Ⅰ (v49542)
 [Click here](https://github.com/QuintomCDM/vn-gamescripts/blob/main/gamescripts/v49542/v49542_%E5%A4%8F%E3%81%B8%E3%81%AE%E6%96%B9%E8%88%9F%E2%85%A0.txt)  
 Extracted game script using [RLD Text Extractor](tools#rld-text-extractor)  
