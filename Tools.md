@@ -33,3 +33,6 @@ Link: https://github.com/QuintomCDM/rldtextextractor
 
 # FreeMote
 Link: https://github.com/UlyssesWu/FreeMote
+
+# NxFileViewer
+Link: https://github.com/Myster-Tee/NxFileViewer
